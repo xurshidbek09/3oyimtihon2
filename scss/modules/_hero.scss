@@ -1,0 +1,75 @@
+.hero-section {
+    background-image: url("../images/hero_bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+}
+
+.hero {
+    padding-top: 206px;
+}
+
+.hero-title {
+    max-width: 793px;
+    font-weight: 900;
+    font-size: 89px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: $clr-white;
+    margin-bottom: 37px;
+}
+
+.hero-btn {
+    padding: 12px 39px;
+    @include flex($align: center, $justify: start, $gap: 5px);
+    border: none;
+    border-radius: 3px;
+    background-color: #4bd8b5;
+    background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+    @include text-style(
+        $w-t: 900,
+        $size: 18px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+    text-transform: uppercase;
+}
+
+.icons {
+    @include flex($align: center, $justify: start, $gap: 15px);
+    flex-direction: column;
+    position: absolute;
+    bottom: 54px;
+    right: 54px;
+}
+
+    @media (max-width: 747px) {
+    
+        .hero {
+            width: 100%;
+            padding-left: 21px;
+            padding-top: 122px;
+            padding-right: 20px;
+        }
+    
+    }
+
+    @media (max-width: 527px) {
+
+    
+    .icons{
+        display: none;
+    }
+    }
+    @media (max-width: 400px) {
+        .hero-btn{
+            margin-left: 25px;
+        }
+        .hero {
+    text-align: center;
+    }
+
+    }

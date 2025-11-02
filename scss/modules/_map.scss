@@ -1,0 +1,138 @@
+.map-section {
+    background-color: #4f4f4f;
+    position: relative;
+    
+}
+
+.map {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+.map-title {
+    @include text-style(
+        $w-t: 900,
+        $size: 48px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+    text-align: center;
+    margin-bottom: 60px;
+}
+.map-title ~ img {
+    margin-bottom: 30px;
+}
+.map-img{
+    max-width: 100%;
+    max-height: 100%;
+}
+.map_btn {
+    padding: 12px 39px;
+    margin: 0 auto;
+    @include flex($align: center, $justify: start, $gap: 5px);
+    border: none;
+    border-radius: 3px;
+    background-color: #4bd8b5;
+    background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+    @include text-style(
+        $w-t: 900,
+        $size: 18px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+}
+
+.map-content-wrapper {
+    width: 436px;
+    border-radius: 8px;
+    background-color: $clr-black;
+    padding: 40px 44px;
+    position: absolute;
+    @include flex($align: center, $justify: start, $gap: 20px);
+    top: 363px;
+    left: 96px;
+}
+
+.map-contents {
+    width: 252px;
+}
+
+.map-contents-title {
+    @include text-style(
+        $w-t: 900,
+        $size: 18px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+    margin-bottom: 7px;
+}
+
+.map-contents-text {
+    @include text-style(
+        $w-t: 400,
+        $size: 14px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-light
+    );
+    margin-bottom: 5px;
+}
+.map-contents-text > span {
+    @include text-style(
+        $w-t: 500,
+        $size: 14px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-light
+    );
+}
+
+@media (max-width: 640px) {
+    .map {
+        padding: 100px 20px;
+    }
+    .map-img {
+        width: 600px;
+        height: 290px;
+    }
+    .map-content-wrapper {
+        top: 295px;
+        left: 92px;
+    }
+}
+
+@media (max-width: 320px) {
+    .map {
+        padding: 50px 10px;
+    }
+    .map-img {
+        width: 300px;
+        height: 160px;
+    }
+    .map-content-wrapper {
+        width: 238px;
+        height: 113px;
+        top: 200px;
+        left: 45px;
+        padding: 15px;
+    }
+    .map-eagle {
+        width: 40px;
+        height: 40px;
+    }
+    .map-contents-title {
+        font-size: 14px;
+    }
+    .map-contents-text {
+        font-size: 11px;
+        font-weight: 400;
+        span {
+            font-size: 11px;
+            font-weight: 500;
+        }
+    }
+}

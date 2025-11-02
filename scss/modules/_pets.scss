@@ -1,0 +1,71 @@
+.pets-section {
+    background-color: #333333;
+    padding: 100px 0px;
+}
+
+.pets {
+    text-align: center;
+    position: relative;
+}
+
+.pets-title {
+    @include text-style(
+        $w-t: 900,
+        $size: 48px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+    margin-bottom: 35px;
+}
+.right-arrow {
+    position: absolute;
+    left: -50px;
+    top: 45%;
+}
+.left-arrow {
+    position: absolute;
+    right: -50px;
+    top: 45%;
+}
+.pets-list {
+    @include flex($align: center, $justify: space-between, $gap: 30px);
+}
+.pets-list--item {
+    margin-bottom: 70px;
+}
+.pets_btn {
+    padding: 17px 17px;
+    border: none;
+    border-radius: 3px;
+    background-color: #4bd8b5;
+    background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+    @include text-style(
+        $w-t: 900,
+        $size: 18px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+}
+
+@media (max-width: 1296px) {
+    .pets {
+        max-width: 100%;
+    }
+    .pets-list {
+        overflow: hidden;
+    }
+    .left-arrow{
+        display: none;
+    }    
+    .right-arrow{
+        display: none;
+    }
+}
+
+@media (max-width: 320px) {
+    .pets_btn {
+        font-size: 16px;
+    }
+}

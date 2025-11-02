@@ -1,0 +1,14 @@
+@mixin flex($align: center, $justify: space-between, $gap:0px) {
+  display: flex;
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+}
+
+@mixin text-style($w-t: 400, $size: 16px, $leading: 100%, $spacing: 0%, $clr: #FEFEFE) {
+  font-weight: $w-t;
+  font-size: $size;
+  line-height: $leading;
+  letter-spacing: $spacing;
+  color: $clr;
+}

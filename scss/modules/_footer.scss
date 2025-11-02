@@ -1,0 +1,113 @@
+.site-footer {
+    background-color: $clr-black;
+    margin: 0 auto;
+}
+
+.footer {
+    @include flex($align: center, $justify: space-between, $gap: 300px);
+    margin: 0 auto;
+    padding: 100px 0px;
+}
+
+
+
+.contact-form {
+    width: 383px;
+}
+
+.checkbox {
+    @include flex($align: center, $justify: start, $gap: 6px);
+    margin-bottom: 16px;
+    @include text-style($w-t: 400,$size: 12px,$leading: 100%,$spacing: 0%,$clr: #BDBDBD)
+
+}
+
+.form_btn {
+    @include flex($align: center, $justify: space-between, $gap: 24px);
+    @include text-style($w-t: 500,$size: 14px,$leading: 100%,$spacing: 0%,$clr: $clr-white);
+    background: transparent;
+    border: none;
+    margin-left: 223px;
+}
+
+.footer-links-content {
+    @include flex($align: start, $justify: start, $gap: 0px);
+    flex-direction: column;
+}
+
+.footer-links {
+    @include flex($align: center, $justify: space-between, $gap: 72px);
+    margin-bottom: 73px;
+}
+
+.footer-navbar__list {
+    @include flex($align: center, $justify: space-between, $gap: 53px);
+}
+
+.footer-navbar__list--item > a{
+    @include text-style($w-t: 500, $size: 16px,  $leading: 100%, $spacing: 0%,$clr: $clr-light);
+}
+
+.footer-links-btn {
+    padding: 17px 26px;
+    border: none;
+    border-radius: 3px;
+    background-color: #4bd8b5;
+    background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+    @include text-style($w-t: 500,$size: 18px,$leading: 100%,$spacing: 0%,$clr: $clr-white);
+}
+
+.footer-links-text1 {
+    @include text-style($w-t: 700,$size: 14px,$leading: 100%,$spacing: 0%,$clr: $clr-light);
+margin-bottom: 35px;
+}
+.footer-links-text2{
+    @include text-style($w-t: 400,$size: 14px,$leading: 100%,$spacing: 0%,$clr: $clr-light);
+    margin-bottom: 20px;
+}
+.footer-links-text{
+    @include text-style($w-t: 400,$size: 14px,$leading: 100%,$spacing: 0%,$clr: $clr-light);
+
+}
+.contact-form-title {
+    @include text-style($w-t: 900,
+        $size: 20px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white );
+    margin-bottom: 33px;
+}
+
+.contact-form>input,
+.contact-form>textarea {
+        width: 383px;
+        @include flex($align: center, $justify: space-between, $gap: 20px);
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid #bdbdbd;
+        padding: 8px 0;
+        margin-bottom: 25px;
+        outline: none;
+        font-size: 14px;
+}
+@media (max-width: 640px){
+    .footer-navbar__list {
+    @include flex($align: center, $justify: space-between, $gap: 5px);
+    flex-direction: column;
+}
+.footer {
+    @include flex($align: start, $justify: space-between, $gap: 20px);
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 96px 20px;
+}
+.form_btn{
+    margin-bottom: 77px;
+}
+.f-icons{
+    @include flex($align: center, $justify: space-between, $gap: 5px);
+}
+.footer-links-text{
+    margin-bottom: 20px;
+}
+}

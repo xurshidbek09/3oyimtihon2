@@ -1,0 +1,53 @@
+.site-header {
+    background-color: #333333;
+    box-shadow: 0px 4px 8px 0px #2c654d14;
+}
+.header {
+    margin: 0 auto;
+    padding: 26px 100px;
+    @include flex ($align: center, $justify: space-between, $gap: 0px);
+
+}
+.header-navbar__list {
+    @include flex ($align: center, $justify: start, $gap: 83px);
+}
+.burger-icon {
+    display: none;
+}
+.header-navbar__list--item > a {
+    @include text-style(
+        $w-t: 500,
+        $size: 16px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+    transition: all 0.3s;
+}
+.header-navbar__list--item > a:hover {
+    font-weight: 900;
+    text-decoration: underline;
+}
+.header-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    &:hover {
+        transition: 0.3s;
+    }
+}
+@media (max-width: 1084px) {
+    
+    .header-navbar {
+        display: none;
+    }
+    .burger-icon {
+        display: block;
+    }
+    .header{
+        padding: 26px 50px;
+    }
+
+}
