@@ -37,7 +37,7 @@
 .works-btn {
     padding: 12px 39px;
     @include flex($align: center, $justify: start, $gap: 5px);
-    border: none;
+    border: 2px solid #4bd8b5;
     border-radius: 3px;
     background-color: #4bd8b5;
     background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
@@ -51,6 +51,10 @@
     text-align: center;
     text-transform: uppercase;
     margin: 0 auto;
+     &:hover{
+        color: #4bd8b5;
+        background: transparent;
+    }
 }
 
 @media (max-width: 821px) {
